@@ -1,0 +1,61 @@
+= Prioridade dos Requisitos =
+
+== Essencial ==
+Requisito sem o qual o software não entra em funcionamento. Requisitos essenciais são requisitos imprescindíveis, devendo ser desenvolvidos no início do processo.
+
+== Importante ==
+Requisito sem o qual o software entra em funcionamento, mas de forma não satisfatória. Requisitos importantes devem ser implantados o mais rápido possível, mas se não forem, parte do sistema poderá ser implantada mesmo assim.
+
+== Desejável ==
+Requisitos que não comprometem as funcionalidades básicas do sistema, isto é, o sistema pode funcionar de forma satisfatória sem eles. Requisitos desejáveis são requisitos que podem ser implantados por último, sem comprometer o funcionamento geral do sistema.
+
+= Requisitos =
+
+== Interface ==
+* Tela de Acompanhamento de 4, 6, 9 e 12 videos por vez.
+* Funcionar no Chrome 43 ou Superior
+* Visualizar diversas operações simultaneas
+* Visualizar Log (Dispositivos)
+* Visualizar status da câmera (Gravando ou não e ligada ou desligada) (Dispositivos)
+* Visualizar GPS e status (Dispositivos)
+* Visualizar status do Wifi (Dispositivos)
+* Visualizar status do 3G/GPRS/GSM (Dispositivos)
+* Visualizar espaço disponível e utilizado (Dispositivos)
+* Visualizar nível de bateria e quais estão ativas (Dispositivespaço disponível e utilizadoos)
+
+[Essencial]
+
+== Hierarquia ==
+* Apenas quem tem permissão pode visualizar determinada operação, tela ou usuário
+
+[Essencial]
+
+== CRUD de Pessoas ==
+[Essencial]
+== CRUD do Usuário Logado ==
+[Essencial]
+== CRUD de Grupos ==
+* Veiculos, Bases Operacionais, Regimentos
+
+[Essencial]
+== CRUD de Operação ==
+[Essencial]
+== Drag 'n Drop ==
+[Essencial]
+== Enviar Usuários ao Dispositivo ==
+[Essencial]
+== Enviar Servidor Base/Cliente ao Dispositivo ==
+[Essencial]
+== Editar Configurações do Servidor ==
+[Essencial]
+== Editar Configurações do Dispositivo ==
+[Essencial]
+== Receber Dados/Videos Gravados do Dispositivo ==
+[Essencial]
+== Receber Dados/Videos em Tempo Real do Dispositivo ==
+[Essencial]
+
+== Integração com CCTV (Circuito Fechado de TV) ==
+* Integrar com Genetec, Digifort ou ISS
+
+[Essencial]
